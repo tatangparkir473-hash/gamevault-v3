@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Agents - GameVault</title><link rel="stylesheet" href="/static/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head><body>
+<nav class="topnav">
+  <div class="brand">🎮 GameVault</div>
+  <a href="/">Dashboard</a><a href="/library">Library</a><a href="/agents" class="active">AI Agents</a>
+</nav>
+<div class="container">
+  <div class="section-title">🤖 AI Gaming Agents</div>
+  <div class="stats-row">
+    <div class="stat-card"><div class="label">Total Runs</div><div class="value">5,550</div></div>
+    <div class="stat-card"><div class="label">Total Tokens</div><div class="value">26.5M</div></div>
+    <div class="stat-card"><div class="label">Active Agents</div><div class="value">3</div></div>
+    <div class="stat-card"><div class="label">Daily Cost</div><div class="value">$5.30</div></div>
+  </div>
+  {{range .agents}}
+  <div class="agent-card">
+    <div class="agent-header">
+      <div class="agent-name">🤖 {{.Name}}</div>
+      <span class="badge {{if eq .Status "active"}}badge-active{{else}}badge-idle{{end}}">{{.Status}}</span>
+    </div>
+    <div class="agent-desc">{{.Desc}}</div>
+    <div class="agent-stats">
+      <div>Model: <span>{{.Model}}</span></div>
+      <div>Runs: <span>{{.Runs}}</span></div>
+      <div>Tokens: <span>{{.Tokens}}</span></div>
+    </div>
+  </div>
+  {{end}}
+</div></body></html>

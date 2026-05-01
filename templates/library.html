@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Library - GameVault</title><link rel="stylesheet" href="/static/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head><body>
+<nav class="topnav">
+  <div class="brand">🎮 GameVault</div>
+  <a href="/">Dashboard</a><a href="/library" class="active">Library</a><a href="/agents">AI Agents</a>
+</nav>
+<div class="container">
+  <div class="section-title">📚 Game Library</div>
+  <div class="card">
+    <table>
+      <tr><th>Name</th><th>Genre</th><th>Platform</th><th>Hours</th><th>Rating</th><th>Price</th></tr>
+      {{range .games}}
+      <tr>
+        <td><a href="/game/{{.ID}}" style="color:var(--neon);text-decoration:none;font-weight:600">{{.Name}}</a></td>
+        <td><span class="tag">{{.Genre}}</span></td>
+        <td>{{.Platform}}</td>
+        <td>{{.Hours}}h</td>
+        <td><span class="game-rating">⭐ {{.Rating}}</span></td>
+        <td><span class="game-price">{{.Price}}</span></td>
+      </tr>
+      {{end}}
+    </table>
+  </div>
+</div></body></html>

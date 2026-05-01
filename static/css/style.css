@@ -1,0 +1,40 @@
+
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0d0a1a;--surface:#13102a;--card:#1a1535;--border:#2a2450;--purple:#a855f7;--purple-dark:#7c3aed;--neon:#c084fc;--green:#22c55e;--gold:#eab308;--red:#ef4444;--cyan:#22d3ee;--text:#e8e0ff;--muted:#7b6fa0;--white:#fff}
+body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif}
+.topnav{background:var(--surface);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;height:60px;position:sticky;top:0;z-index:100}
+.topnav .brand{font-size:1.3rem;font-weight:700;color:var(--neon);margin-right:2rem;text-shadow:0 0 10px rgba(168,85,247,0.5)}
+.topnav a{color:var(--muted);text-decoration:none;padding:0.5rem 1rem;font-size:0.9rem;transition:0.2s}
+.topnav a:hover,.topnav a.active{color:var(--neon)}
+.container{max-width:1400px;margin:0 auto;padding:1.5rem}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:1.5rem}
+.stat-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.2rem}
+.stat-card .label{font-size:0.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.05em}
+.stat-card .value{font-size:1.8rem;font-weight:700;margin:0.3rem 0;color:var(--neon)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:1.5rem}
+.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5rem;margin-bottom:1.5rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem}
+.card h2{font-size:1.1rem;color:var(--neon);margin-bottom:1rem}
+.game-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.2rem;cursor:pointer;transition:0.3s}
+.game-card:hover{border-color:var(--purple);box-shadow:0 0 20px rgba(168,85,247,0.2);transform:translateY(-2px)}
+.game-name{font-weight:700;font-size:1.05rem;color:var(--white);margin-bottom:0.3rem}
+.game-genre{font-size:0.8rem;color:var(--neon);background:rgba(168,85,247,0.1);padding:0.2rem 0.6rem;border-radius:20px;display:inline-block;margin-bottom:0.5rem}
+.game-meta{font-size:0.8rem;color:var(--muted);display:flex;gap:0.8rem}
+.game-rating{color:var(--gold);font-weight:700}
+.game-price{color:var(--green);font-weight:600}
+.game-tags{display:flex;gap:0.3rem;margin-top:0.5rem;flex-wrap:wrap}
+.tag{background:rgba(168,85,247,0.1);border:1px solid var(--border);padding:0.15rem 0.5rem;border-radius:20px;font-size:0.7rem;color:var(--neon)}
+.section-title{font-size:1.3rem;font-weight:700;color:var(--white);margin-bottom:1.5rem}
+.badge{display:inline-block;padding:0.2rem 0.6rem;border-radius:20px;font-size:0.75rem;font-weight:600}
+.badge-active{background:rgba(34,197,94,0.15);color:var(--green)}
+.badge-idle{background:rgba(234,179,8,0.15);color:var(--gold)}
+.agent-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.2rem;margin-bottom:0.8rem}
+.agent-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem}
+.agent-name{font-weight:700;font-size:1rem;color:var(--white)}
+.agent-desc{font-size:0.85rem;color:var(--muted);margin:0.5rem 0}
+.agent-stats{display:flex;gap:1.5rem;font-size:0.8rem}
+.agent-stats span{color:var(--neon);font-weight:600}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:0.75rem;color:var(--muted);text-transform:uppercase;padding:0.6rem 0.5rem;border-bottom:1px solid var(--border)}
+td{padding:0.7rem 0.5rem;border-bottom:1px solid rgba(42,36,80,0.5);font-size:0.9rem}
+.review-text{font-style:italic;color:var(--muted);padding:1rem;background:var(--surface);border-left:3px solid var(--purple);border-radius:0 8px 8px 0;margin:1rem 0}
